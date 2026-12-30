@@ -4,8 +4,7 @@ An end-to-end data analytics project on **8.6 years of my own Twitch viewing his
 
 ### 🔗 [Open the live dashboard](https://eduquxcpsukcvlgvwjrgax.streamlit.app/)
 
-<!-- Add a screenshot: upload an image to an "images" folder, then replace the line below -->
-<!-- ![Dashboard overview](images/overview.png) -->
+![Dashboard overview](images/overview.png)
 
 ---
 
@@ -13,12 +12,13 @@ An end-to-end data analytics project on **8.6 years of my own Twitch viewing his
 
 | Metric | Result |
 |---|---|
-| Total time watched | **5,697 hours** |
-| Most-watched channel | **caedrel**, about 33% of all hours |
-| Top content | **League of Legends**, about 64% of hours |
-| Peak year | **2024** (1,831 hours) |
+| Total time watched | **5,546 hours** across 1,273 channels |
+| Sessions recorded | **28,417** (average 11.7 minutes) |
+| Most-watched channel | **caedrel**, 33.2% of all hours |
+| Top content | **League of Legends**, 56.9% of sessions |
+| Peak year | **2024** (1,823 hours) |
 | Platform shift | Android to web from **2022** |
-| Binge days (3+ hours) | about **35%** of viewing days |
+| Binge days (3+ hours) | **21%** of days |
 
 ---
 
@@ -77,6 +77,7 @@ The app opens at http://localhost:8501.
 ```
 Twitch-Analytics/
 ├── README.md
+├── images/           ← dashboard screenshots
 ├── Notebooks/          ← stages 1 to 6 (01_ to 06_)
 └── stage7/           ← stage 7: the dashboard
     ├── app.py          ← Streamlit dashboard
