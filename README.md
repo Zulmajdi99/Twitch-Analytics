@@ -26,12 +26,12 @@ An end-to-end data analytics project on **8.6 years of my own Twitch viewing his
 
 | Stage | What it covers | Output |
 |---|---|---|
-| 1 | Data inspection of the raw Twitch export | `notebooks/01_data_inspection.ipynb` |
-| 2 + 2b | Data cleaning (minute-watched and video-play data) | `notebooks/02_data_cleaning.ipynb`, `notebooks/02b_video_play_cleaning.ipynb` |
-| 3 | Exploratory data analysis | `notebooks/03_eda.ipynb` |
-| 4 | Feature engineering (29,443 rows × 36 features, daily aggregates with rolling windows) | `notebooks/04_feature_engineering.ipynb` |
-| 5 | Behavioral analytics (loyalty, binge patterns, esports seasons) | `notebooks/05_behavioral_analytics.ipynb` |
-| 6 | 12 interactive Plotly charts built as reusable functions | `notebooks/06_visualizations.ipynb` |
+| 1 | Data inspection of the raw Twitch export | `Notebooks/01_data_inspection.ipynb` |
+| 2 + 2b | Data cleaning (minute-watched and video-play data) | `Notebooks/02_data_cleaning.ipynb`, `Notebooks/02b_video_play_cleaning.ipynb` |
+| 3 | Exploratory data analysis | `Notebooks/03_eda.ipynb` |
+| 4 | Feature engineering (29,443 rows × 36 features, daily aggregates with rolling windows) | `Notebooks/04_feature_engineering.ipynb` |
+| 5 | Behavioral analytics (loyalty, binge patterns, esports seasons) | `Notebooks/05_behavioral_analytics.ipynb` |
+| 6 | 12 interactive Plotly charts built as reusable functions | `Notebooks/06_visualizations.ipynb` |
 | 7 | Streamlit dashboard with 6 tabs, deployed on Streamlit Cloud | `stage7/app.py`, `stage7/charts.py` |
 
 ---
@@ -77,7 +77,7 @@ The app opens at http://localhost:8501.
 ```
 Twitch-Analytics/
 ├── README.md
-├── notebooks/          ← stages 1 to 6 (01_ to 06_)
+├── Notebooks/          ← stages 1 to 6 (01_ to 06_)
 └── stage7/           ← stage 7: the dashboard
     ├── app.py          ← Streamlit dashboard
     ├── charts.py       ← 12 chart functions
